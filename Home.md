@@ -33,3 +33,9 @@
 ***
 
 - [Temperature Sensor](Temperature-Sensor)
+
+***
+### OTHERS
+***
+
+- [CPU Temperature](CPU-Temp)
