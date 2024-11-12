@@ -6,18 +6,30 @@
 - [Pin](Pin)
 - [PWM Pin](PWM)
 
-* LEDs
-* RGB LEDs
+***
 
-* Buzzers
+- [LED](LED)
+- [RGB LED](RGB-LED)
 
-* Motors
-* Motor Drivers
+***
 
-* IR LEDs
-* IR Receivers
-* PIR Motion Sensor
+- [Buzzer](Buzzer)
 
-* Ultrasonic Distance Sensor
+***
 
-* Temperature Sensor
+- [Motor](Motor)
+- [Motor Driver](Motor-Driver)
+
+***
+
+- [IR LED](IR-LED)
+- [IR Receiver](IR-Receiver)
+- [PIR Motor-Sensor](PIR-Motion-Sensor)
+
+***
+
+- [Ultrasonic Distance Sensor (USDS)](USDS)
+
+***
+
+- [Temperature Sensor](Temperature-Sensor)
