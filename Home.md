@@ -3,7 +3,7 @@ Welcome to the RpiL docs!
 
 Here is where detailed documentation for this library will be.
 
-* Pin
+- [pin](#pin)
 * PWM Pin
 
 * LEDs
