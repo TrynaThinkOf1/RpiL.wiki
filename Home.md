@@ -3,6 +3,8 @@
 
 ### Here is where detailed documentation for this library will be.
 
+***
+
 - [Pin](Pin)
 - [PWM Pin](PWM)
 
