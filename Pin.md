@@ -26,3 +26,15 @@ import time
 pin1 = pin(24, 'IN') #set up a new pin
 
 pin1.on()
+time.sleep(1)
+pin1.off()
+time.sleep(2)
+pin1.toggle()
+time.sleep(1)
+
+if pin1.value() in [GPIO.HIGH, 1]:
+    pin1.off()
+else:
+    pin1.on()
+```
+That example would set up a GPIO pin in GPIO #24, turn the pin on, wait 1 second, turn the pin off, wait 2 seconds, toggle the pin (if its off, turn it on, and vice versa), then wait 1 second, then check whether the pin is on (GPIO.HIGH, 1), and if it is on, turn it off, and vice versa (kind of like a manual toggle just to demonstrate how the pin.value() function returns a value as GPIO.HIGH, GPIO.LOW, 1, 0.
