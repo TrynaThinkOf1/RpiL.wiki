@@ -3,7 +3,7 @@
 
 ### Here is where detailed documentation for this library will be.
 
-- [Pin](#Pin)
+- [Pin](Pin)
 * PWM Pin
 
 * LEDs
