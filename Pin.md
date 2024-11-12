@@ -1,6 +1,4 @@
-## Pin
-
-# How to use class pin to control a GPIO pin (on, off, toggle; value).
+# How to control a GPIO pin.
 
 the class accepts two args:  
 * Pin Number  
