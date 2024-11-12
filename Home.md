@@ -1,7 +1,7 @@
-Welcome to the RpiL docs!
+# Welcome to the RpiL docs!
 
 
-Here is where detailed documentation for this library will be.
+### Here is where detailed documentation for this library will be.
 
 - [Pin](#Pin)
 * PWM Pin
